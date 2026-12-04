@@ -26,21 +26,11 @@ const Nav = () => {
 
       {/* Navigation Links */}
       <div className="hidden md:flex justify-center flex-grow">
-        <Link href="/" legacyBehavior>
-          <a className={`${linkClasses('/')} mx-4`}>Home</a>
-        </Link>
-        <Link href="/about" legacyBehavior>
-          <a className={`${linkClasses('/about')} mx-4`}>About Us</a>
-        </Link>
-        <Link href="/showcase" legacyBehavior>
-          <a className={`${linkClasses('/showcase')} mx-4`}>Showcase</a>
-        </Link>
-        {/* <Link href="/services" legacyBehavior>
-          <a className={`${linkClasses('/services')} mx-4`}>Services</a>
-        </Link> */}
-        <Link href="/contact" legacyBehavior>
-          <a className={`${linkClasses('/contact')} mx-4`}>Contact</a>
-        </Link>
+        <Link href="/" className={`${linkClasses('/')} mx-4`}>Home</Link>
+        <Link href="/about" className={`${linkClasses('/about')} mx-4`}>About Us</Link>
+        <Link href="/showcase" className={`${linkClasses('/showcase')} mx-4`}>Showcase</Link>
+        {/* <Link href="/services" className={`${linkClasses('/services')} mx-4`}>Services</Link> */}
+        <Link href="/contact" className={`${linkClasses('/contact')} mx-4`}>Contact</Link>
       </div>
 
       {/* Mobile Menu Button */}
@@ -77,21 +67,11 @@ const Nav = () => {
 
       {isOpen && (
         <div className="absolute top-16 left-0 right-0 bg-gradient-to-l from-indigo-950 via-black to-indigo-950 md:hidden flex flex-col items-center space-y-4 py-4">
-          <Link href="/" legacyBehavior>
-            <a className="text-white hover:text-blue-500">Home</a>
-          </Link>
-          <Link href="/about" legacyBehavior>
-            <a className="text-white hover:text-blue-500">About Us</a>
-          </Link>
-          <Link href="/showcase" legacyBehavior>
-            <a className="text-white hover:text-blue-500">Showcase</a>
-          </Link>
-          <Link href="/services" legacyBehavior>
-            <a className="text-white hover:text-blue-500">Services</a>
-          </Link>
-          <Link href="/contact" legacyBehavior>
-            <a className="text-white hover:text-blue-500">Contact</a>
-          </Link>
+          <Link href="/" className="text-white hover:text-blue-500">Home</Link>
+          <Link href="/about" className="text-white hover:text-blue-500">About Us</Link>
+          <Link href="/showcase" className="text-white hover:text-blue-500">Showcase</Link>
+          <Link href="/services" className="text-white hover:text-blue-500">Services</Link>
+          <Link href="/contact" className="text-white hover:text-blue-500">Contact</Link>
         </div>
       )}
     </nav>

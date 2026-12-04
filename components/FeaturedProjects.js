@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import ModalVideo from 'react-modal-video';
-import 'react-modal-video/css/modal-video.min.css';
+import React, { useCallback, useState } from 'react';
+import VideoModal from './VideoModal';
 
 const projects = [
   {
@@ -33,6 +32,7 @@ const FeaturedProjects = () => {
     setVideoId(id);
     setOpen(true);
   };
+  const closeModal = useCallback(() => setOpen(false), []);
 
   return (
     <section className="featured-projects bg-gradient-to-b bg-indigo-950 text-white py-20">
@@ -64,13 +64,7 @@ const FeaturedProjects = () => {
           ))}
         </div>
       </div>
-      <ModalVideo
-        channel="youtube"
-        autoplay
-        isOpen={isOpen}
-        videoId={videoId}
-        onClose={() => setOpen(false)}
-      />
+      <VideoModal isOpen={isOpen} videoId={videoId} onClose={closeModal} />
     </section>
   );
 };

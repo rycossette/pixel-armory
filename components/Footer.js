@@ -36,13 +36,13 @@ const Footer = () => {
         <div>
           <h4 className="font-bold mb-4">Quick Links</h4>
           <ul className="space-y-2">
-            <li><Link href="/" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Home</a></Link></li>
-            <li><Link href="/about" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">About Us</a></Link></li>
-            <li><Link href="/gallery" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Showcase</a></Link></li>
-            <li><Link href="/services" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Services</a></Link></li>
-            <li><Link href="/contact" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Contact</a></Link></li>
-            <li><Link href="/privacy" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Privacy Policy</a></Link></li>
-            <li><Link href="/terms" legacyBehavior><a className="text-gray-400 hover:text-white text-sm">Terms of Service</a></Link></li>
+            <li><Link href="/" className="text-gray-400 hover:text-white text-sm">Home</Link></li>
+            <li><Link href="/about" className="text-gray-400 hover:text-white text-sm">About Us</Link></li>
+            <li><Link href="/gallery" className="text-gray-400 hover:text-white text-sm">Showcase</Link></li>
+            <li><Link href="/services" className="text-gray-400 hover:text-white text-sm">Services</Link></li>
+            <li><Link href="/contact" className="text-gray-400 hover:text-white text-sm">Contact</Link></li>
+            <li><Link href="/privacy" className="text-gray-400 hover:text-white text-sm">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="text-gray-400 hover:text-white text-sm">Terms of Service</Link></li>
           </ul>
         </div>
 
@@ -69,26 +69,18 @@ const Footer = () => {
         <div>
           <h4 className="font-bold mb-4">Follow Us</h4>
           <div className="flex space-x-4">
-            <Link href="https://twitter.com/yourprofile" legacyBehavior>
-              <a className="text-gray-400 hover:text-white">
+            <Link href="https://twitter.com/yourprofile" className="text-gray-400 hover:text-white">
                 <FontAwesomeIcon icon={faTwitter} size="2x" />
-              </a>
-            </Link>
-            <Link href="https://facebook.com/yourprofile" legacyBehavior>
-              <a className="text-gray-400 hover:text-white">
+              </Link>
+            <Link href="https://facebook.com/yourprofile" className="text-gray-400 hover:text-white">
                 <FontAwesomeIcon icon={faFacebook} size="2x" />
-              </a>
-            </Link>
-            <Link href="https://instagram.com/yourprofile" legacyBehavior>
-              <a className="text-gray-400 hover:text-white">
+              </Link>
+            <Link href="https://instagram.com/yourprofile" className="text-gray-400 hover:text-white">
                 <FontAwesomeIcon icon={faInstagram} size="2x" />
-              </a>
-            </Link>
-            <Link href="https://linkedin.com/yourprofile" legacyBehavior>
-              <a className="text-gray-400 hover:text-white">
+              </Link>
+            <Link href="https://linkedin.com/yourprofile" className="text-gray-400 hover:text-white">
                 <FontAwesomeIcon icon={faLinkedin} size="2x" />
-              </a>
-            </Link>
+              </Link>
           </div>
         </div>
       </div>
